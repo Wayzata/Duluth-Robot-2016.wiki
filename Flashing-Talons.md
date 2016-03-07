@@ -3,6 +3,6 @@
 3. All Talons are shown under the CAN interface. The PDP should be above all the Talons.
 4. Find the Talon to be flashed -- it will probably have an ID of 0.
 5. Click on it to open it.
-6. Change the ID to whatever Electrical says.
+6. Change the ID to whatever the design says.
 7. Choose to **Light Device LED**.
 8. Choose Save.
